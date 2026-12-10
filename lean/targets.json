@@ -24,6 +24,30 @@
           "value": "该递推通过辅助数组中的有限次多项式运算求出各阶对数多项式，也称累积量多项式。"
         }
       },
+      "review": {
+        "boundary_cases": "The logarithm has zero constant coefficient, the input has constant coefficient one, and the recurrence uses the base at n = 1 and the sole summand j = 1 at n = 2.",
+        "correspondence": {
+          "conclusion": "The conjunction requires an admissible family and identifies R n 1 with L n for every such family and every n ≥ 1.",
+          "correspondence": "The positive indices are preserved. In the recursive case n = m + 2 and j = r + 1 identify the same bounds, binomial weights and two lower row indices.",
+          "definitions": "The coefficient algebra, factorial weights, formal logarithm, row-one initialization and binomial convolution are all explicitly represented in Target.lean.",
+          "hypotheses": "The family satisfies the displayed formal series equality and the row index in the identity is positive. Positive columns occur throughout the source recurrence.",
+          "reviewer": "site-review-rkXZIACcYLQNiJdsTkD8rJrBQRMan6KDs71vxpBlN18",
+          "scope": "The source identifies only the first-column polynomials, with all positive columns used in the auxiliary definition. The fixed TrureTuring theorem proves the unbounded claim.",
+          "source_statement": "OEIS A263634 FORMULA line 356 supplies the generating function and line 358 states Kurkov’s auxiliary-array definition and unbounded first-column conjecture."
+        },
+        "dependencies": "Mathlib provides the multivariate polynomial ring, coefficientwise power series, formal logarithm, natural binomial coefficients and finite sums. The existing proof is cited separately through the pinned TrureTuring result.",
+        "domains": "The positive-index subring embeds in the natural-index algebra. The source series and positive recursion stay in this subring. The coefficient identity uniquely determines each family term there by invertibility of the factorial.",
+        "evidence": {
+          "audit_sha256": "f3f1321e6911eef3f95d89bf58cba1b1dc4848a57e44ea15dcca36d709d3d6eb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "be80e96afb06981db3e9a014d1f6eae5b44d746f0da22c85e9afa5b53d089ed8"
+        },
+        "nonvacuity": "Factorial normalization of the coefficients of the formal logarithm provides a family. The positive row range begins at one and has no upper bound.",
+        "preparer": "site-publication-0aae7403635807d2f81641943a395f38b6fdfa56",
+        "reviewer": "site-review-rkXZIACcYLQNiJdsTkD8rJrBQRMan6KDs71vxpBlN18",
+        "source_sha256": "74c8e231da889a5b27c53017fed021e90dff8ccbf1816cba11175785f24d45c0",
+        "target_digest": "b2e0a31878bda77c77d67bc6244f14566c640f7df1c97805ceae179cc8d764d2"
+      },
       "source": {
         "authors": [
           "Mikhail Kurkov"
@@ -34,7 +58,7 @@
         "revision": "0aae7403635807d2f81641943a395f38b6fdfa56",
         "sha256": "74c8e231da889a5b27c53017fed021e90dff8ccbf1816cba11175785f24d45c0"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b2e0a31878bda77c77d67bc6244f14566c640f7df1c97805ceae179cc8d764d2"
     }
   }
