@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-144116-ED03-KurkovA263634LogarithmicPolynomialRecursion",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $A=\\mathbb{Q}[x_1,x_2,\\ldots]$. Consider the family $(L_n)_{n\\ge 1}$ of polynomials in $A$ specified by the formal generating function\n\n$$\\log\\!\\left(1+\\sum_{i\\ge 1}x_i\\frac{t^i}{i!}\\right)=\\sum_{n\\ge 1}L_n\\frac{t^n}{n!}.$$\n\nDefine $R(1,k)=x_k$ for each integer $k\\ge 1$. For integers $n\\ge 2$ and $k\\ge 1$, define\n\n$$R(n,k)=R(n-1,k+1)-\\sum_{j=1}^{n-1}\\binom{n-2}{j-1}R(j,k)R(n-j,1).$$\n\nShow that a family satisfying the generating-function identity exists and that, for every such family and every integer $n\\ge 1$,\n\n$$R(n,1)=L_n.$$",
+          "title": "Kurkov’s conjecture on the recurrence for logarithmic polynomials in OEIS A263634",
+          "value": "The recursion computes each logarithmic polynomial, also called a cumulant polynomial, by finite polynomial operations in the auxiliary array."
+        },
+        "zh": {
+          "statement": "令 $A=\\mathbb{Q}[x_1,x_2,\\ldots]$。考虑由下列形式生成函数等式指定的 $A$ 中的多项式族 $(L_n)_{n\\ge 1}$。\n\n$$\\log\\!\\left(1+\\sum_{i\\ge 1}x_i\\frac{t^i}{i!}\\right)=\\sum_{n\\ge 1}L_n\\frac{t^n}{n!}.$$\n\n对每个整数 $k\\ge 1$ 定义 $R(1,k)=x_k$。对整数 $n\\ge 2$ 和 $k\\ge 1$，按下式递推。\n\n$$R(n,k)=R(n-1,k+1)-\\sum_{j=1}^{n-1}\\binom{n-2}{j-1}R(j,k)R(n-j,1).$$\n\n证明满足该生成函数等式的多项式族存在，并且对每个这样的族和每个整数 $n\\ge 1$，均有\n\n$$R(n,1)=L_n.$$",
+          "title": "Kurkov 关于 OEIS A263634 对数多项式递推的猜想",
+          "value": "该递推通过辅助数组中的有限次多项式运算求出各阶对数多项式，也称累积量多项式。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Mikhail Kurkov"
+        ],
+        "locator": "OEIS A263634, FORMULA, Mikhail Kurkov’s unnumbered conjecture of 30 March 2025 beginning “Conjecture: row polynomials are R(n,1) for n > 0”. The preceding generating-function line defines the row polynomials.",
+        "path": "README.md",
+        "prior_credit": "Mikhail Kurkov proposed the recurrence identity on 30 March 2025. Peter Luschny affirmed it on 27 November 2026. The cited TrureTuring theorem proves the full identity and the existence of the family specified by the generating function.",
+        "revision": "0aae7403635807d2f81641943a395f38b6fdfa56",
+        "sha256": "74c8e231da889a5b27c53017fed021e90dff8ccbf1816cba11175785f24d45c0"
+      },
+      "state": "preparing",
+      "target_digest": "b2e0a31878bda77c77d67bc6244f14566c640f7df1c97805ceae179cc8d764d2"
+    }
+  }
 }
